@@ -21,6 +21,8 @@ Plain HTML, CSS and JavaScript. No build step, no libraries, nothing loaded from
 | `assets/dypeg.js` | Light curve of DY Pegasi with the 85 measured points |
 | `assets/img` | Portrait, screenshots, tab icon and link preview |
 
+After changing a file in `assets`, raise the number in `?v=2` in `index.html`. Otherwise returning visitors see the old file for up to ten minutes.
+
 To try it locally, run `python -m http.server` in this folder and open http://localhost:8000.
 
 ## Contact
