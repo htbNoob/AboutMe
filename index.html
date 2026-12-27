@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Marvin Kohls, experimental physicist</title>
 <meta name="description" content="Marvin Kohls, experimental physicist at GSI in Darmstadt. Strangeness in heavy-ion collisions, pion beams with HADES, machine learning, and exoplanet transits.">
-<meta name="theme-color" content="#2a2270">
+<meta name="theme-color" content="#1f1a5e">
 <link rel="canonical" href="https://htbnoob.github.io/AboutMe/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Marvin Kohls, experimental physicist">
@@ -16,19 +16,22 @@
 <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.className = 'js';</script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Marvin Kohls","honorificPrefix":"Dr.","jobTitle":"Researcher","url":"https://htbnoob.github.io/AboutMe/","worksFor":{"@type":"Organization","name":"GSI Helmholtzzentrum für Schwerionenforschung"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Goethe University Frankfurt"},"sameAs":["https://inspirehep.net/authors/1891223","https://www.linkedin.com/in/marvin-kohls-0195991b7/","https://github.com/htbNoob","https://apps.aavso.org/v2/users/mkohls/"]}
+{"@context":"https://schema.org","@type":"Person","name":"Marvin Kohls","honorificPrefix":"Dr.","jobTitle":"Researcher","url":"https://htbnoob.github.io/AboutMe/","image":"https://htbnoob.github.io/AboutMe/assets/img/portrait.webp","worksFor":{"@type":"Organization","name":"GSI Helmholtzzentrum für Schwerionenforschung"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Goethe University Frankfurt"},"sameAs":["https://inspirehep.net/authors/1891223","https://www.linkedin.com/in/marvin-kohls-0195991b7/","https://github.com/htbNoob","https://apps.aavso.org/v2/users/mkohls/"]}
 </script>
 </head>
 <body>
-<a class="skip" href="#research">Skip to content</a>
+<a class="skip" href="#about">Skip to content</a>
 
-<header class="top">
-  <nav class="menu" aria-label="Sections">
+<header class="bar">
+  <a class="brand" href="#top"><img src="assets/img/icon.svg" alt="" width="32" height="32">Marvin Kohls</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Sections">
     <ul>
       <li><a href="#research">Research</a></li>
       <li><a href="#publications">Publications</a></li>
-      <li><a href="#talks">Talks</a></li>
+      <li><a href="#talks">Conferences</a></li>
       <li><a href="#software">Software</a></li>
       <li><a href="#games">Didactic games</a></li>
       <li><a href="#astronomy">Exoplanets</a></li>
@@ -36,367 +39,307 @@
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
-  <div class="who">
-    <h1>Marvin Kohls</h1>
-    <p>I am an experimental physicist at GSI in Darmstadt. With the HADES spectrometer I study how strange particles are made when heavy nuclei collide, and I coordinate the beamtimes of its elementary reactions physics program.</p>
-    <p>Outside of work I follow the transits of exoplanets.</p>
-    <p class="reach"><a href="mailto:m.kohls@gsi.de">m.kohls@gsi.de</a> <a href="https://inspirehep.net/authors/1891223">INSPIRE</a> <a href="https://www.linkedin.com/in/marvin-kohls-0195991b7/">LinkedIn</a> <a href="https://github.com/htbNoob">GitHub</a></p>
-  </div>
-  <figure class="plot">
-    <canvas id="tracks" role="img" aria-label="Velocity against momentum for simulated particle tracks. Pions, kaons, protons, deuterons and tritons each follow their own curve. The kaons are marked in yellow."></canvas>
-    <figcaption>
-      <p class="read" id="reading"></p>
-      <p>How to find a kaon: a particle's momentum and velocity give its mass, so every species follows its own curve. Move across the plot to weigh a particle. These tracks come from a simple simulation, not from HADES data, and real kaons (yellow) are far rarer.</p>
-    </figcaption>
-  </figure>
 </header>
 
 <main>
-  <section class="sec" id="research">
+  <section class="hero" id="top">
+    <canvas id="collision" role="img" aria-label="Animation: two silver nuclei collide and send out particles, among them two kaons marked in yellow."></canvas>
+    <div class="say">
+      <h1>Marvin Kohls</h1>
+      <p>Experimental physicist at GSI in Darmstadt. I study how strange particles are made when heavy nuclei collide.</p>
+      <div class="go"><a class="btn main" href="#publications">See publications</a><a class="btn line" href="#contact">Get in touch</a></div>
+    </div>
+    <div class="event">
+      <strong id="event"></strong>
+      Simulated Ag+Ag collision. Kaons (yellow) are far rarer in reality.
+      <div class="ctl"><button class="small" type="button" id="again">New collision</button><button class="small" type="button" id="play">Pause</button></div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="card0">
+      <img src="assets/img/portrait.webp" width="320" height="400" alt="Portrait of Marvin Kohls">
+      <div class="tx">
+        <h2>Researcher at GSI and HADES</h2>
+        <p>I am a physicist at the GSI Helmholtz Centre for Heavy Ion Research. I coordinate the beamtimes of the Elementary Reactions Physics Program at the HADES spectrometer, simulate future campaigns and develop analysis software, often with neural networks.</p>
+        <p>Outside of work I follow the transits of exoplanets.</p>
+        <p class="reach"><a href="mailto:m.kohls@gsi.de">m.kohls@gsi.de</a> <a href="https://inspirehep.net/authors/1891223">INSPIRE</a> <a href="https://www.linkedin.com/in/marvin-kohls-0195991b7/">LinkedIn</a> <a href="https://github.com/htbNoob">GitHub</a></p>
+      </div>
+    </div>
+    <div class="facts">
+      <div><b data-to="23">23</b><span>scientific works, 4 of them as first author</span></div>
+      <div><b data-to="3.3" data-dec="1" data-rest=" billion">3.3 billion</b><span>Ag+Ag collisions analysed for my PhD</span></div>
+      <div><b data-to="6">6</b><span>contributions to international conferences</span></div>
+      <div><b data-to="18">18</b><span>exoplanet observations in the AAVSO database</span></div>
+    </div>
+  </section>
+
+  <section class="band" id="research">
     <h2>Research</h2>
-    <div class="body">
-      <div class="topic">
+    <div class="split">
+      <div class="rise">
         <h3>Strange particles below threshold</h3>
         <p>When silver nuclei meet at 1.58 GeV per nucleon, a single pair of nucleons does not have enough energy to make a K<sup>−</sup> or a φ meson. Both appear anyway, because the hot and dense matter in the collision zone works together.</p>
         <p>For my PhD I reconstructed K<sup>+</sup>, K<sup>−</sup> and φ in 3.3 billion central Ag+Ag collisions recorded by HADES in 2019. The yields of strange hadrons rise with the number of participating nucleons to the power 1.50 ± 0.03, in agreement with earlier Au+Au data. Decays of φ mesons supply about 15&nbsp;% of the K<sup>−</sup> spectra, which explains much of why the K<sup>−</sup> look colder than the K<sup>+</sup>.</p>
       </div>
-      <div class="topic">
+      <figure class="plot">
+        <canvas id="tracks" role="img" aria-label="Velocity against momentum for simulated particle tracks. Pions, kaons, protons, deuterons and tritons each follow their own curve. The kaons are marked in yellow."></canvas>
+        <figcaption>
+          <p class="read" id="reading"></p>
+          <p>How to find a kaon: momentum and velocity give the mass, so every species follows its own curve. Move across the plot to weigh a particle. Simple simulation, not HADES data; real kaons are far rarer.</p>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="duo">
+      <div>
+        <svg viewBox="0 0 600 270" role="img" aria-label="Sketch of the pion beam. Ions hit a beryllium target. The pions made there travel 33 metres to a second target inside HADES, where some collisions send out an electron and a positron.">
+          <path d="M20 120H150M168 120H452" stroke="#b9b6d8" stroke-width="1.5"/>
+          <circle class="fly" style="--d:132px;--t:1.5s;--w:-0.00s" cx="20" cy="120" r="7" fill="#1f1a5e"/><circle class="fly" style="--d:132px;--t:1.5s;--w:-0.38s" cx="20" cy="120" r="7" fill="#1f1a5e"/><circle class="fly" style="--d:132px;--t:1.5s;--w:-0.75s" cx="20" cy="120" r="7" fill="#1f1a5e"/><circle class="fly" style="--d:132px;--t:1.5s;--w:-1.12s" cx="20" cy="120" r="7" fill="#1f1a5e"/><circle class="fly" style="--d:280px;--t:2.6s;--w:-0.00s" cx="172" cy="120" r="5" fill="#0f55d0"/><circle class="fly" style="--d:280px;--t:2.6s;--w:-0.37s" cx="172" cy="120" r="5" fill="#0f55d0"/><circle class="fly" style="--d:280px;--t:2.6s;--w:-0.74s" cx="172" cy="120" r="5" fill="#0f55d0"/><circle class="fly" style="--d:280px;--t:2.6s;--w:-1.11s" cx="172" cy="120" r="5" fill="#0f55d0"/><circle class="fly" style="--d:280px;--t:2.6s;--w:-1.49s" cx="172" cy="120" r="5" fill="#0f55d0"/><circle class="fly" style="--d:280px;--t:2.6s;--w:-1.86s" cx="172" cy="120" r="5" fill="#0f55d0"/><circle class="fly" style="--d:280px;--t:2.6s;--w:-2.23s" cx="172" cy="120" r="5" fill="#0f55d0"/>
+          <rect x="150" y="84" width="18" height="72" fill="#575378"/><rect x="262" y="98" width="5" height="44" fill="#3cc4b1"/><rect x="380" y="98" width="5" height="44" fill="#3cc4b1"/>
+          <rect x="452" y="104" width="10" height="32" fill="#1f1a5e"/>
+          <path d="M481 80L499 100M481 160L499 140" stroke="#575378" stroke-width="5"/><path d="M509 36L545 76M509 204L545 164" stroke="#1f1a5e" stroke-width="8"/>
+          <g class="pair" stroke="#d99a00" stroke-width="2.6" fill="none"><path d="M462 118Q497 90 562 24"/><path d="M462 122Q497 150 562 216"/></g>
+          <text x="20" y="98" class="q">ions</text><text x="159" y="182" text-anchor="middle">beryllium</text><text x="318" y="82" text-anchor="middle" class="q">pions, 33 m</text><text x="325" y="170" text-anchor="middle" class="q">beam trackers</text><text x="540" y="125">HADES</text><text x="570" y="30" class="q">e</text><text x="579" y="23" class="q" style="font-size:11px">+</text><text x="570" y="224" class="q">e</text><text x="579" y="217" class="q" style="font-size:11px">−</text></svg>
         <h3>Pion beams at GSI</h3>
         <p>GSI can send a secondary pion beam of up to 2.7 GeV/<i>c</i> onto the HADES target. That gives access to baryon resonances, to how they couple to mesons, and to their electromagnetic structure through rare decays into electron pairs. I prepare the next campaigns with simulations and presented the program at MESON 2026.</p>
       </div>
-      <div class="topic">
+      <div>
+        <svg viewBox="0 0 600 270" role="img" aria-label="Sketch of a neural network. Momentum, velocity and energy loss go in; the probabilities for kaon, pion and proton come out. The expected energy loss guides the training."><path class="wire" d="M150 60L265 45"/><path class="wire" d="M150 60L265 92"/><path class="wire" d="M150 60L265 138"/><path class="wire" d="M150 60L265 185"/><path class="wire" d="M150 115L265 45"/><path class="wire" d="M150 115L265 92"/><path class="wire" d="M150 115L265 138"/><path class="wire" d="M150 115L265 185"/><path class="wire" d="M150 170L265 45"/><path class="wire" d="M150 170L265 92"/><path class="wire" d="M150 170L265 138"/><path class="wire" d="M150 170L265 185"/><path class="wire" d="M265 45L380 45"/><path class="wire" d="M265 45L380 92"/><path class="wire" d="M265 45L380 138"/><path class="wire" d="M265 45L380 185"/><path class="wire" d="M265 92L380 45"/><path class="wire" d="M265 92L380 92"/><path class="wire" d="M265 92L380 138"/><path class="wire" d="M265 92L380 185"/><path class="wire" d="M265 138L380 45"/><path class="wire" d="M265 138L380 92"/><path class="wire" d="M265 138L380 138"/><path class="wire" d="M265 138L380 185"/><path class="wire" d="M265 185L380 45"/><path class="wire" d="M265 185L380 92"/><path class="wire" d="M265 185L380 138"/><path class="wire" d="M265 185L380 185"/><path class="wire" d="M380 45L480 70"/><path class="wire" d="M380 45L480 115"/><path class="wire" d="M380 45L480 160"/><path class="wire" d="M380 92L480 70"/><path class="wire" d="M380 92L480 115"/><path class="wire" d="M380 92L480 160"/><path class="wire" d="M380 138L480 70"/><path class="wire" d="M380 138L480 115"/><path class="wire" d="M380 138L480 160"/><path class="wire" d="M380 185L480 70"/><path class="wire" d="M380 185L480 115"/><path class="wire" d="M380 185L480 160"/><path class="sig k" fill="none" style="animation-delay:-0.00s" d="M150 60L265 92L380 138L480 70"/><path class="sig k" fill="none" style="animation-delay:-0.37s" d="M150 115L265 138L380 92L480 70"/><path class="sig k" fill="none" style="animation-delay:-0.74s" d="M150 170L265 45L380 138L480 70"/><path class="sig" fill="none" style="animation-delay:-1.11s" d="M150 60L265 185L380 45L480 115"/><path class="sig" fill="none" style="animation-delay:-1.48s" d="M150 170L265 92L380 185L480 160"/><circle cx="150" cy="60" r="8" fill="#1f1a5e"/><circle cx="150" cy="115" r="8" fill="#1f1a5e"/><circle cx="150" cy="170" r="8" fill="#1f1a5e"/><circle cx="265" cy="45" r="8" fill="#1f1a5e"/><circle cx="265" cy="92" r="8" fill="#1f1a5e"/><circle cx="265" cy="138" r="8" fill="#1f1a5e"/><circle cx="265" cy="185" r="8" fill="#1f1a5e"/><circle cx="380" cy="45" r="8" fill="#1f1a5e"/><circle cx="380" cy="92" r="8" fill="#1f1a5e"/><circle cx="380" cy="138" r="8" fill="#1f1a5e"/><circle cx="380" cy="185" r="8" fill="#1f1a5e"/><circle cx="480" cy="70" r="8" fill="#fec832"/><circle cx="480" cy="115" r="8" fill="#1f1a5e"/><circle cx="480" cy="160" r="8" fill="#1f1a5e"/>
+          <text x="132" y="65" text-anchor="end">momentum</text><text x="132" y="120" text-anchor="end">velocity</text><text x="132" y="175" text-anchor="end">energy loss</text>
+          <text x="500" y="75">kaon</text><text x="500" y="120">pion</text><text x="500" y="165">proton</text>
+          <path d="M322 238V204" stroke="#575378" stroke-width="1.5"/><path d="M317 210l5-8 5 8z" fill="#575378"/><text class="q" x="322" y="257" text-anchor="middle">expected energy loss of a kaon</text></svg>
         <h3>Neural networks that know some physics</h3>
         <p>About one collision in a hundred contains a K<sup>+</sup>. To find it, I train neural networks on everything the detector measures about a track. A physics-informed term in the training tells the network how much energy a kaon should lose in the drift chambers, which clearly improved the networks that learn from simulated and real data together.</p>
       </div>
     </div>
   </section>
 
-  <section class="sec" id="publications">
-    <h2>Publications</h2>
-    <div class="body">
-      <p>I am an author of 23 works listed on <a href="https://inspirehep.net/authors/1891223">INSPIRE</a> as of December 2026. Four are my own; the others are collaboration papers with around a hundred authors each.</p>
+  <section class="band pale" id="publications">
+    <div class="pubtop">
+      <div>
+        <h2>Publications</h2>
+        <p class="lead">I am an author of 23 works listed on <a href="https://inspirehep.net/authors/1891223">INSPIRE</a> as of December 2026. Four are my own; the others are collaboration papers with around a hundred authors each.</p>
+      </div>
+      <div>
+        <ul class="years" role="img" aria-label="Works per year: 2020 4, 2021 2, 2022 4, 2023 6, 2024 2, 2025 2, 2026 3">
+          <li><i style="--n:4"></i>2020</li>
+          <li><i style="--n:2"></i>2021</li>
+          <li><i style="--n:4"></i>2022</li>
+          <li><i class="f" style="--n:3"></i><i style="--n:3"></i>2023</li>
+          <li><i style="--n:2"></i>2024</li>
+          <li><i class="f" style="--n:1"></i><i style="--n:1"></i>2025</li>
+          <li><i style="--n:3"></i>2026</li>
+        </ul>
+        <p class="key"><span class="f">first author</span><span>collaboration</span></p>
+      </div>
+    </div>
+    <div class="pick" id="pick" role="group" aria-label="Show publications" hidden>
+      <button type="button" value="all" aria-pressed="true">All (23)</button><button type="button" value="own" aria-pressed="false">First author (4)</button><button type="button" value="hades" aria-pressed="false">HADES Collaboration (17)</button><button type="button" value="r3b" aria-pressed="false">R<sup>3</sup>B Collaboration (2)</button>
+    </div>
+    <div data-group="own">
       <h3 class="gap">First author</h3>
-        <ul class="rows own">
-          <li>
-            <span class="y">2025</span>
-            <div>
-              <p class="t"><a href="https://arxiv.org/abs/2509.17685">Particle Identification with MLPs and PINNs Using HADES Data</a></p>
-              <p class="m">Proceedings of EuCAIFCon 2025, submitted to SciPost Physics Proceedings, <a href="https://arxiv.org/abs/2509.17685">arXiv:2509.17685</a></p>
-              <p class="d">Neural networks separate rare kaons from protons and pions. A term in the loss function carries the Bethe–Bloch formula for the energy loss.</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2023</span>
-            <div>
-              <p class="t"><a href="https://publikationen.ub.uni-frankfurt.de/files/79720/mkohls_PhD-thesis.pdf">Production of K<sup>±</sup> and φ-Mesons in Ag+Ag-Collisions at 1.58 A GeV</a></p>
-              <p class="m">PhD thesis, Goethe University Frankfurt, <a href="https://repository.gsi.de/record/348002">GSI-2024-00053</a>, <a href="https://publikationen.ub.uni-frankfurt.de/files/79720/mkohls_PhD-thesis.pdf">full text (PDF)</a></p>
-              <p class="d">Yields and spectra of charged kaons and φ mesons in the 0–30&nbsp;% most central collisions, compared with statistical models.</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2023</span>
-            <div>
-              <p class="t"><a href="https://doi.org/10.22323/1.419.0028">Reconstruction of Charged Kaons and φ(1020) from Ag+Ag Collisions at <span class="nb">√<i>s</i><sub>NN</sub> = 2.55 GeV</span></a></p>
-              <p class="m">PoS FAIRness2022, 028, for the HADES Collaboration</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2023</span>
-            <div>
-              <p class="t"><a href="https://doi.org/10.1051/epjconf/202327603011">Reconstruction of charged Kaons and φ(1020) in Ag+Ag collisions at <span class="nb">√<i>s</i><sub>NN</sub> = 2.55 GeV</span> with HADES</a></p>
-              <p class="m">EPJ Web of Conferences 276, 03011, for the HADES Collaboration</p>
-            </div>
-          </li>
-        </ul>
-      <h3 class="gap">With the HADES Collaboration</h3>
-        <ul class="rows">
-          <li>
-            <span class="y">2026</span>
-            <div>
-              <p class="t"><a href="https://arxiv.org/abs/2611.27880">Study of two-photon femtoscopic correlations in Ag+Ag collisions at <span class="nb">√<i>s</i><sub>NN</sub> = 2.55 GeV</span> with HADES</a></p>
-              <p class="m">Preprint, arXiv:2611.27880</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2026</span>
-            <div>
-              <p class="t"><a href="https://doi.org/10.1016/j.physletb.2026.140745">Formation and lifetime measurements of light hypernuclei in Ag+Ag collisions at <span class="nb">√<i>s</i><sub>NN</sub> = 2.55 GeV</span></a></p>
-              <p class="m">Physics Letters B 880, 140745</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2026</span>
-            <div>
-              <p class="t"><a href="https://doi.org/10.1016/j.physletb.2026.140338">First measurement of massive virtual photon emission from N* baryon resonances</a></p>
-              <p class="m">Physics Letters B 875, 140338</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2025</span>
-            <div>
-              <p class="t"><a href="https://doi.org/10.1103/PhysRevC.111.024908">Inclusive e<sup>+</sup>e<sup>−</sup> production in collisions of pions with protons and nuclei in the second resonance region of baryons</a></p>
-              <p class="m">Physical Review C 111, 024908</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2024</span>
-            <div>
-              <p class="t"><a href="https://doi.org/10.1140/epja/s10050-024-01346-y">Hadron production and propagation in pion-induced reactions on nuclei</a></p>
-              <p class="m">European Physical Journal A 60, 156</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2024</span>
-            <div>
-              <p class="t"><a href="https://doi.org/10.1140/epja/s10050-023-01214-1">Investigation of the Σ<sup>0</sup> production mechanism in p(3.5 GeV)+p collisions</a></p>
-              <p class="m">European Physical Journal A 60, 18</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2023</span>
-            <div>
-              <p class="t"><a href="https://doi.org/10.1103/PhysRevC.108.064902">Production of hydrogen isotopes and charged pions in p (3.5 GeV) + Nb reactions</a></p>
-              <p class="m">Physical Review C 108, 064902</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2023</span>
-            <div>
-              <p class="t"><a href="https://doi.org/10.1140/epja/s10050-023-00936-6">Proton, deuteron and triton flow measurements in Au+Au collisions at <span class="nb">√<i>s</i><sub>NN</sub> = 2.4 GeV</span></a></p>
-              <p class="m">European Physical Journal A 59, 80</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2022</span>
-            <div>
-              <p class="t"><a href="https://doi.org/10.1016/j.physletb.2022.137506">Measurement of global polarization of Λ hyperons in few-GeV heavy-ion collisions</a></p>
-              <p class="m">Physics Letters B 835, 137506</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2022</span>
-            <div>
-              <p class="t"><a href="https://doi.org/10.1140/epja/s10050-022-00796-6">Impact of the Coulomb field on charged-pion spectra in few-GeV heavy-ion collisions</a></p>
-              <p class="m">European Physical Journal A 58, 166</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2022</span>
-            <div>
-              <p class="t"><a href="https://doi.org/10.22323/1.400.0003">HADES and the QCD phase diagram</a></p>
-              <p class="m">PoS CPOD2021, 003</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2022</span>
-            <div>
-              <p class="t"><a href="https://doi.org/10.1051/epjconf/202227108004">New results on light nuclei, hyperons and hypernuclei from HADES</a></p>
-              <p class="m">EPJ Web of Conferences 271, 08004</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2021</span>
-            <div>
-              <p class="t"><a href="https://doi.org/10.1016/j.physletb.2021.136421">Correlated pion-proton pair emission off hot and dense QCD matter</a></p>
-              <p class="m">Physics Letters B 819, 136421</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2021</span>
-            <div>
-              <p class="t"><a href="https://doi.org/10.1140/epja/s10050-021-00388-w">Production and electromagnetic decay of hyperons: a feasibility study with HADES as a phase-0 experiment at FAIR</a></p>
-              <p class="m">European Physical Journal A 57, 138, with PANDA</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2020</span>
-            <div>
-              <p class="t"><a href="https://doi.org/10.1103/PhysRevLett.125.262301">Directed, elliptic, and higher order flow harmonics of protons, deuterons, and tritons in Au+Au collisions at <span class="nb">√<i>s</i><sub>NN</sub> = 2.4 GeV</span></a></p>
-              <p class="m">Physical Review Letters 125, 262301</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2020</span>
-            <div>
-              <p class="t"><a href="https://doi.org/10.1140/epja/s10050-020-00237-2">Charged-pion production in Au+Au collisions at <span class="nb">√<i>s</i><sub>NN</sub> = 2.4 GeV</span></a></p>
-              <p class="m">European Physical Journal A 56, 259</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2020</span>
-            <div>
-              <p class="t"><a href="https://doi.org/10.1103/PhysRevC.102.024914">Proton-number fluctuations in <span class="nb">√<i>s</i><sub>NN</sub> = 2.4 GeV</span> Au+Au collisions studied with HADES</a></p>
-              <p class="m">Physical Review C 102, 024914</p>
-            </div>
-          </li>
-        </ul>
-      <h3 class="gap">With the R<sup>3</sup>B Collaboration</h3>
-        <ul class="rows">
-          <li>
-            <span class="y">2023</span>
-            <div>
-              <p class="t"><a href="https://doi.org/10.1051/epjconf/202327904003">Coulomb dissociation of <sup>16</sup>O into <sup>4</sup>He and <sup>12</sup>C</a></p>
-              <p class="m">EPJ Web of Conferences 279, 04003</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2020</span>
-            <div>
-              <p class="t"><a href="https://doi.org/10.1088/1742-6596/1668/1/012016">Coulomb dissociation of <sup>16</sup>O into <sup>4</sup>He and <sup>12</sup>C</a></p>
-              <p class="m">Journal of Physics: Conference Series 1668, 012016</p>
-            </div>
-          </li>
-        </ul>
-    </div>
-  </section>
-
-  <section class="sec" id="talks">
-    <h2>Conference contributions</h2>
-    <div class="body">
-        <ul class="rows" style="margin-top:0">
-          <li>
-            <span class="y">2026</span>
-            <div>
-              <p class="t"><a href="https://indico.meson.if.uj.edu.pl/event/6/contributions/489/">The GSI pion beam program: QCD-driven studies of hadron structure and dynamics</a></p>
-              <p class="m">Invited talk, <a href="https://indico.meson.if.uj.edu.pl/event/6/">MESON 2026</a>, Kraków, Poland. <a href="https://indico.meson.if.uj.edu.pl/event/6/contributions/489/attachments/356/693/MKohls_HADES_Meson2026_PionBeamProgram.pdf">Slides (PDF)</a>. Proceedings paper accepted.</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2025</span>
-            <div>
-              <p class="t"><a href="https://arxiv.org/abs/2509.17685">Particle Identification with MLPs and PINNs Using HADES Data</a></p>
-              <p class="m">2nd European AI for Fundamental Physics Conference (EuCAIFCon), Cagliari, Italy</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2024</span>
-            <div>
-              <p class="t"><a href="https://indico.in2p3.fr/event/29792/contributions/137396/">Systematics of Hidden and Open Strangeness Production in Few GeV HICs</a></p>
-              <p class="m">Poster, Strangeness in Quark Matter, Strasbourg, France</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2023</span>
-            <div>
-              <p class="t"><a href="https://indico.cern.ch/event/1139644/contributions/5497620/">Systematics of Hidden and Open Strangeness Production in Few GeV Heavy Ion Collisions</a></p>
-              <p class="m">Poster, Quark Matter, Houston, USA</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2022</span>
-            <div>
-              <p class="t"><a href="https://indico.cern.ch/event/1037821/contributions/4841795/">Production of Charged Kaons and φ(1020) in Ag+Ag Collisions at <span class="nb">√<i>s</i><sub>NN</sub> = 2.55 GeV</span></a></p>
-              <p class="m">Talk, Strangeness in Quark Matter, Busan, Republic of Korea</p>
-            </div>
-          </li>
-          <li>
-            <span class="y">2022</span>
-            <div>
-              <p class="t"><a href="https://indico.gsi.de/event/13960/contributions/62036/">Production of Charged Kaons and φ(1020) in Ag+Ag Collisions at <span class="nb">√<i>s</i><sub>NN</sub> = 2.55 GeV</span></a></p>
-              <p class="m">Talk, FAIR next generation scientists (FAIRness), Paralia, Greece</p>
-            </div>
-          </li>
-        </ul>
-    </div>
-  </section>
-
-  <section class="sec" id="software">
-    <h2>Research software</h2>
-    <div class="body">
-      <ul class="tools">
+      <ul class="own">
         <li>
-          <h3><a href="https://git.gsi.de/ffn/xsecbrowser">Cross section browser</a></h3>
-          <p>A tool for browsing cross sections.</p>
-          <p class="m">The link currently works only inside the GSI network.</p>
+          <p class="y">2025</p>
+          <p class="t"><a href="https://arxiv.org/abs/2509.17685">Particle Identification with MLPs and PINNs Using HADES Data</a></p>
+          <p class="d">Neural networks separate rare kaons from protons and pions. A term in the loss function carries the Bethe–Bloch formula for the energy loss.</p>
+          <p class="m">Proceedings of EuCAIFCon 2025, submitted to SciPost Physics Proceedings, <a href="https://arxiv.org/abs/2509.17685">arXiv:2509.17685</a></p>
         </li>
         <li>
-          <h3><a href="https://github.com/htbNoob/FeynmanGraphTinkerBox">Feynman Graph Tinker Box</a></h3>
-          <p>A Python toolkit that goes from a Feynman graph to an amplitude, a cross section and simulated events, for quick lowest-order estimates.</p>
-          <p class="m">Open source, MIT license</p>
+          <p class="y">2023</p>
+          <p class="t"><a href="https://publikationen.ub.uni-frankfurt.de/files/79720/mkohls_PhD-thesis.pdf">Production of K<sup>±</sup> and φ-Mesons in Ag+Ag-Collisions at 1.58 A GeV</a></p>
+          <p class="d">Yields and spectra of charged kaons and φ mesons in the 0–30&nbsp;% most central collisions, compared with statistical models.</p>
+          <p class="m">PhD thesis, Goethe University Frankfurt, <a href="https://repository.gsi.de/record/348002">GSI-2024-00053</a>, <a href="https://publikationen.ub.uni-frankfurt.de/files/79720/mkohls_PhD-thesis.pdf">full text (PDF)</a></p>
+        </li>
+        <li>
+          <p class="y">2023</p>
+          <p class="t"><a href="https://doi.org/10.22323/1.419.0028">Reconstruction of Charged Kaons and φ(1020) from Ag+Ag Collisions at <span class="nb">√<i>s</i><sub>NN</sub> = 2.55 GeV</span></a></p>
+          <p class="m">PoS FAIRness2022, 028, for the HADES Collaboration</p>
+        </li>
+        <li>
+          <p class="y">2023</p>
+          <p class="t"><a href="https://doi.org/10.1051/epjconf/202327603011">Reconstruction of charged Kaons and φ(1020) in Ag+Ag collisions at <span class="nb">√<i>s</i><sub>NN</sub> = 2.55 GeV</span> with HADES</a></p>
+          <p class="m">EPJ Web of Conferences 276, 03011, for the HADES Collaboration</p>
+        </li>
+      </ul>
+    </div>
+    <div data-group="hades">
+      <h3 class="gap">With the HADES Collaboration</h3>
+      <ul class="rows" id="long">
+        <li><span class="y">2026</span><p class="t"><a href="https://arxiv.org/abs/2611.27880">Study of two-photon femtoscopic correlations in Ag+Ag collisions at <span class="nb">√<i>s</i><sub>NN</sub> = 2.55 GeV</span> with HADES</a></p><p class="m">Preprint, arXiv:2611.27880</p></li>
+        <li><span class="y">2026</span><p class="t"><a href="https://doi.org/10.1016/j.physletb.2026.140745">Formation and lifetime measurements of light hypernuclei in Ag+Ag collisions at <span class="nb">√<i>s</i><sub>NN</sub> = 2.55 GeV</span></a></p><p class="m">Physics Letters B 880, 140745</p></li>
+        <li><span class="y">2026</span><p class="t"><a href="https://doi.org/10.1016/j.physletb.2026.140338">First measurement of massive virtual photon emission from N* baryon resonances</a></p><p class="m">Physics Letters B 875, 140338</p></li>
+        <li><span class="y">2025</span><p class="t"><a href="https://doi.org/10.1103/PhysRevC.111.024908">Inclusive e<sup>+</sup>e<sup>−</sup> production in collisions of pions with protons and nuclei in the second resonance region of baryons</a></p><p class="m">Physical Review C 111, 024908</p></li>
+        <li><span class="y">2024</span><p class="t"><a href="https://doi.org/10.1140/epja/s10050-024-01346-y">Hadron production and propagation in pion-induced reactions on nuclei</a></p><p class="m">European Physical Journal A 60, 156</p></li>
+        <li><span class="y">2024</span><p class="t"><a href="https://doi.org/10.1140/epja/s10050-023-01214-1">Investigation of the Σ<sup>0</sup> production mechanism in p(3.5 GeV)+p collisions</a></p><p class="m">European Physical Journal A 60, 18</p></li>
+        <li><span class="y">2023</span><p class="t"><a href="https://doi.org/10.1103/PhysRevC.108.064902">Production of hydrogen isotopes and charged pions in p (3.5 GeV) + Nb reactions</a></p><p class="m">Physical Review C 108, 064902</p></li>
+        <li><span class="y">2023</span><p class="t"><a href="https://doi.org/10.1140/epja/s10050-023-00936-6">Proton, deuteron and triton flow measurements in Au+Au collisions at <span class="nb">√<i>s</i><sub>NN</sub> = 2.4 GeV</span></a></p><p class="m">European Physical Journal A 59, 80</p></li>
+        <li><span class="y">2022</span><p class="t"><a href="https://doi.org/10.1016/j.physletb.2022.137506">Measurement of global polarization of Λ hyperons in few-GeV heavy-ion collisions</a></p><p class="m">Physics Letters B 835, 137506</p></li>
+        <li><span class="y">2022</span><p class="t"><a href="https://doi.org/10.1140/epja/s10050-022-00796-6">Impact of the Coulomb field on charged-pion spectra in few-GeV heavy-ion collisions</a></p><p class="m">European Physical Journal A 58, 166</p></li>
+        <li><span class="y">2022</span><p class="t"><a href="https://doi.org/10.22323/1.400.0003">HADES and the QCD phase diagram</a></p><p class="m">PoS CPOD2021, 003</p></li>
+        <li><span class="y">2022</span><p class="t"><a href="https://doi.org/10.1051/epjconf/202227108004">New results on light nuclei, hyperons and hypernuclei from HADES</a></p><p class="m">EPJ Web of Conferences 271, 08004</p></li>
+        <li><span class="y">2021</span><p class="t"><a href="https://doi.org/10.1016/j.physletb.2021.136421">Correlated pion-proton pair emission off hot and dense QCD matter</a></p><p class="m">Physics Letters B 819, 136421</p></li>
+        <li><span class="y">2021</span><p class="t"><a href="https://doi.org/10.1140/epja/s10050-021-00388-w">Production and electromagnetic decay of hyperons: a feasibility study with HADES as a phase-0 experiment at FAIR</a></p><p class="m">European Physical Journal A 57, 138, with PANDA</p></li>
+        <li><span class="y">2020</span><p class="t"><a href="https://doi.org/10.1103/PhysRevLett.125.262301">Directed, elliptic, and higher order flow harmonics of protons, deuterons, and tritons in Au+Au collisions at <span class="nb">√<i>s</i><sub>NN</sub> = 2.4 GeV</span></a></p><p class="m">Physical Review Letters 125, 262301</p></li>
+        <li><span class="y">2020</span><p class="t"><a href="https://doi.org/10.1140/epja/s10050-020-00237-2">Charged-pion production in Au+Au collisions at <span class="nb">√<i>s</i><sub>NN</sub> = 2.4 GeV</span></a></p><p class="m">European Physical Journal A 56, 259</p></li>
+        <li><span class="y">2020</span><p class="t"><a href="https://doi.org/10.1103/PhysRevC.102.024914">Proton-number fluctuations in <span class="nb">√<i>s</i><sub>NN</sub> = 2.4 GeV</span> Au+Au collisions studied with HADES</a></p><p class="m">Physical Review C 102, 024914</p></li>
+      </ul>
+      <button class="more" id="more" type="button" hidden>Show all 17 HADES papers</button>
+    </div>
+    <div data-group="r3b">
+      <h3 class="gap">With the R<sup>3</sup>B Collaboration</h3>
+      <ul class="rows">
+        <li><span class="y">2023</span><p class="t"><a href="https://doi.org/10.1051/epjconf/202327904003">Coulomb dissociation of <sup>16</sup>O into <sup>4</sup>He and <sup>12</sup>C</a></p><p class="m">EPJ Web of Conferences 279, 04003</p></li>
+        <li><span class="y">2020</span><p class="t"><a href="https://doi.org/10.1088/1742-6596/1668/1/012016">Coulomb dissociation of <sup>16</sup>O into <sup>4</sup>He and <sup>12</sup>C</a></p><p class="m">Journal of Physics: Conference Series 1668, 012016</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" id="talks">
+    <h2>Conference contributions</h2>
+    <ul class="talks">
+      <li class="first">
+        <p class="c">Kraków</p>
+        <p class="w">MESON 2026, Poland</p>
+        <p class="t"><a href="https://indico.meson.if.uj.edu.pl/event/6/contributions/489/">The GSI pion beam program: QCD-driven studies of hadron structure and dynamics</a></p>
+        <p class="m">Invited talk, <a href="https://indico.meson.if.uj.edu.pl/event/6/contributions/489/attachments/356/693/MKohls_HADES_Meson2026_PionBeamProgram.pdf">slides (PDF)</a>. Proceedings paper accepted.</p>
+      </li>
+      <li>
+        <p class="c">Cagliari</p>
+        <p class="w">EuCAIFCon 2025, Italy</p>
+        <p class="t"><a href="https://arxiv.org/abs/2509.17685">Particle Identification with MLPs and PINNs Using HADES Data</a></p>
+        <p class="m">Poster</p>
+      </li>
+      <li>
+        <p class="c">Strasbourg</p>
+        <p class="w">Strangeness in Quark Matter 2024, France</p>
+        <p class="t"><a href="https://indico.in2p3.fr/event/29792/contributions/137396/">Systematics of Hidden and Open Strangeness Production in Few GeV HICs</a></p>
+        <p class="m">Poster</p>
+      </li>
+      <li>
+        <p class="c">Houston</p>
+        <p class="w">Quark Matter 2023, USA</p>
+        <p class="t"><a href="https://indico.cern.ch/event/1139644/contributions/5497620/">Systematics of Hidden and Open Strangeness Production in Few GeV Heavy Ion Collisions</a></p>
+        <p class="m">Poster</p>
+      </li>
+      <li>
+        <p class="c">Busan</p>
+        <p class="w">Strangeness in Quark Matter 2022, Republic of Korea</p>
+        <p class="t"><a href="https://indico.cern.ch/event/1037821/contributions/4841795/">Production of Charged Kaons and φ(1020) in Ag+Ag Collisions at <span class="nb">√<i>s</i><sub>NN</sub> = 2.55 GeV</span></a></p>
+        <p class="m">Talk</p>
+      </li>
+      <li>
+        <p class="c">Paralia</p>
+        <p class="w">FAIRness 2022, Greece</p>
+        <p class="t"><a href="https://indico.gsi.de/event/13960/contributions/62036/">Production of Charged Kaons and φ(1020) in Ag+Ag Collisions at <span class="nb">√<i>s</i><sub>NN</sub> = 2.55 GeV</span></a></p>
+        <p class="m">Talk</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="band pale" id="software">
+    <h2>Research software</h2>
+    <ul class="soft">
+      <li>
+        <h3><a href="https://git.gsi.de/ffn/xsecbrowser">Cross section browser</a></h3>
+        <p>How likely is a reaction at a given beam energy? This tool helps to plan measurements in hadron physics. It searches, plots and fits measured cross sections and can turn them into simulated events. Its database holds tens of thousands of measured points.</p>
+        <p class="m">The link currently works only inside the GSI network.</p>
+      </li>
+      <li>
+        <h3><a href="https://github.com/htbNoob/FeynmanGraphTinkerBox">Feynman Graph Tinker Box</a></h3>
+        <p>A Python toolkit that goes from a Feynman graph to an amplitude, a cross section and simulated events, for quick lowest-order estimates.</p>
+        <p class="m">Open source, MIT license</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="band" id="games">
+    <h2>Didactic games</h2>
+    <p class="lead">Two browser games about how research works, from the first idea to the published paper. Both are free, need no account and are still growing.</p>
+    <div class="games">
+      <div>
+        <a class="shot" href="https://htbnoob.github.io/BuildYourFixedTargetExperiment/"><img src="assets/img/beamtime.webp" width="1280" height="760" loading="lazy" alt="Beamtime: a six-sector spectrometer in a concrete target hall"></a>
+        <h3><a href="https://htbnoob.github.io/BuildYourFixedTargetExperiment/">Beamtime</a></h3>
+        <p>Build a fixed-target experiment, apply for beam, find out what went wrong with the detectors, and publish. A second career lets you run the accelerator.</p>
+      </div>
+      <div>
+        <a class="shot" href="https://htbnoob.github.io/AstronomerSimulator/"><img src="assets/img/dark-time.webp" width="1440" height="860" loading="lazy" alt="Dark Time: a telescope in its dome at night with a live light curve"></a>
+        <h3><a href="https://htbnoob.github.io/AstronomerSimulator/">Dark Time</a></h3>
+        <p>Six years to earn tenure as an astronomer. Choose a site and a telescope, plan nights around weather and Moon, reduce the data and argue with referees.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band sky" id="astronomy">
+    <h2>Exoplanets and variable stars</h2>
+    <p class="lead">Predicted transit times grow more uncertain every year unless someone keeps measuring them. My goal is detailed follow-up observations of known transiting planets. I am a member of the <a href="https://www.aavso.org/">American Association of Variable Star Observers (AAVSO)</a>, of <a href="https://science.nasa.gov/citizen-science/exoplanet-watch/">NASA's Exoplanet Watch</a> and of the <a href="https://www.physikalischer-verein.de/">Physikalischer Verein</a> in Frankfurt.</p>
+    <p class="lead">My AAVSO observer code is <a href="https://apps.aavso.org/v2/users/mkohls/">KMAM</a>. So far it stands for <a href="https://apps.aavso.org/exosite/?obscode=KMAM&amp;in_notes=&amp;star_name=&amp;exoplanet_name=&amp;start_date=&amp;end_date=&amp;results_per_page=&amp;search=true">18 observations of 11 planets</a>. In 2025 I received the AAVSO Exoplanet 10 award.</p>
+    <div class="transit">
+      <canvas id="sky" role="img" aria-label="Animation: a planet crosses its star, and the star's brightness drops and recovers."></canvas>
+      <div>
+        <h3>Planets I have observed</h3>
+        <div class="planets" id="planets" role="group" aria-label="Choose a planet"></div>
+        <div class="info" id="planet" aria-live="polite"></div>
+        <button class="small" type="button" id="hold">Pause</button>
+        <p class="note">Computed from catalogue values (<a href="https://www.exoclock.space/">ExoClock</a>, <a href="https://doi.org/10.1038/s41586-020-2713-y">Vanderburg et al. 2020</a>, <a href="https://arxiv.org/abs/2407.07187">Hartman et al. 2024</a>). Star, planet and path are to scale.</p>
+      </div>
+    </div>
+    <h3 class="gap">My light curve of DY Pegasi</h3>
+    <figure class="curve">
+      <div id="dypeg"></div>
+      <figcaption>This star swells and shrinks every 105 minutes. I measured these 85 points on 25 October 2026; they are in the <a href="https://apps.aavso.org/v2/data/search/photometry/?observer=KMAM">AAVSO database</a>.</figcaption>
+    </figure>
+    <h3 class="gap">Tools for observers</h3>
+    <div class="obs">
+      <div>
+        <a class="shot" href="https://htbnoob.github.io/SeestarExoplanetCalculator/"><img src="assets/img/seestar-calculator.webp" width="1360" height="640" loading="lazy" alt="The calculator's picture of one night: height of each candidate from sunset to sunrise"></a>
+        <h4><a href="https://htbnoob.github.io/SeestarExoplanetCalculator/">Seestar Exoplanet Calculator</a></h4>
+        <p>Which planet transits and star eclipses can your telescope catch tonight, and how clearly will you see them? It runs in the browser, is built around the ZWO Seestar S50 and has presets for larger telescopes.</p>
+      </div>
+      <ul class="side">
+        <li>
+          <h4><a href="https://github.com/htbNoob/SeestarExoplanetCalculatorAndroidApp">Seestar Exoplanet Planner</a></h4>
+          <p>The same planning tools as an Android app.</p>
+        </li>
+        <li>
+          <h4><a href="https://github.com/htbNoob/VarFit">VarFit</a></h4>
+          <p>An Android app that fits variable-star and transit models to Seestar photometry and writes files ready for the AAVSO.</p>
         </li>
       </ul>
     </div>
   </section>
 
-  <section class="sec" id="games">
-    <h2>Didactic games</h2>
-    <div class="body">
-      <p>Two browser games about how research works, from the first idea to the published paper. Both are free, need no account and are still growing.</p>
-      <div class="games">
-        <div>
-          <a href="https://htbnoob.github.io/BuildYourFixedTargetExperiment/"><img src="assets/img/beamtime.webp" width="1280" height="760" loading="lazy" alt="Beamtime: a six-sector spectrometer in a concrete target hall"></a>
-          <h3><a href="https://htbnoob.github.io/BuildYourFixedTargetExperiment/">Beamtime</a></h3>
-          <p>Build a fixed-target experiment, apply for beam, find out what went wrong with the detectors, and publish. A second career lets you run the accelerator.</p>
-        </div>
-        <div>
-          <a href="https://htbnoob.github.io/AstronomerSimulator/"><img src="assets/img/dark-time.webp" width="1440" height="860" loading="lazy" alt="Dark Time: a telescope in its dome at night with a live light curve"></a>
-          <h3><a href="https://htbnoob.github.io/AstronomerSimulator/">Dark Time</a></h3>
-          <p>Six years to earn tenure as an astronomer. Choose a site and a telescope, plan nights around weather and Moon, reduce the data and argue with referees.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sky" id="astronomy">
-    <div class="sec">
-      <h2>Exoplanets and variable stars</h2>
-      <div class="body">
-        <p>Predicted transit times grow more uncertain every year unless someone keeps measuring them. My goal is detailed follow-up observations of known transiting planets. I am a member of the <a href="https://www.aavso.org/">American Association of Variable Star Observers (AAVSO)</a>, of <a href="https://science.nasa.gov/citizen-science/exoplanet-watch/">NASA's Exoplanet Watch</a> and of the <a href="https://www.physikalischer-verein.de/">Physikalischer Verein</a> in Frankfurt.</p>
-        <p>My AAVSO observer code is <a href="https://apps.aavso.org/v2/users/mkohls/">KMAM</a>. So far it stands for <a href="https://apps.aavso.org/exosite/?obscode=KMAM&amp;in_notes=&amp;star_name=&amp;exoplanet_name=&amp;start_date=&amp;end_date=&amp;results_per_page=&amp;search=true">18 observations of 11 planets</a>: <span class="nb">CoRoT-2 b</span>, <span class="nb">NGTS-10 b</span>, <span class="nb">Qatar-1 b</span>, <span class="nb">Qatar-4 b</span>, <span class="nb">Qatar-6 b</span>, <span class="nb">TIC 46432937 b</span>, <span class="nb">TOI-3714 b</span>, <span class="nb">TrES-3 b</span>, <span class="nb">WASP-43 b</span>, <span class="nb">WASP-163 b</span> and <span class="nb">WD 1856+534 b</span>. In 2025 I received the AAVSO Exoplanet 10 award.</p>
-        <figure class="curve">
-          <div id="dypeg"></div>
-          <figcaption>DY Pegasi, a star that swells and shrinks every 105 minutes. I measured these 85 points on 25 October 2026; they are in the <a href="https://apps.aavso.org/v2/data/search/photometry/?observer=KMAM">AAVSO database</a>.</figcaption>
-        </figure>
-        <h3 class="gap">Tools for observers</h3>
-        <ul class="tools wide">
-          <li>
-            <h4><a href="https://htbnoob.github.io/SeestarExoplanetCalculator/">Seestar Exoplanet Calculator</a></h4>
-            <p>Which planet transits and star eclipses can your telescope catch tonight, and how clearly will you see them? It runs in the browser, is built around the ZWO Seestar S50 and has presets for larger telescopes.</p>
-            <a class="wide" style="display:block" href="https://htbnoob.github.io/SeestarExoplanetCalculator/"><img src="assets/img/seestar-calculator.webp" width="1360" height="640" loading="lazy" alt="The calculator's picture of one night: height of each candidate from sunset to sunrise"></a>
-          </li>
-          <li>
-            <h4><a href="https://github.com/htbNoob/SeestarExoplanetCalculatorAndroidApp">Seestar Exoplanet Planner</a></h4>
-            <p>The same planning tools as an Android app.</p>
-          </li>
-          <li>
-            <h4><a href="https://github.com/htbNoob/VarFit">VarFit</a></h4>
-            <p>An Android app that fits variable-star and transit models to Seestar photometry and writes files ready for the AAVSO.</p>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" id="cv">
+  <section class="band" id="cv">
     <h2>Curriculum vitae</h2>
-    <div class="body cv">
+    <div class="cv">
       <div>
         <h3>Positions</h3>
-        <ul>
+        <ol>
           <li><p class="y">Since 2025</p><p class="t">Researcher, GSI Helmholtz Centre for Heavy Ion Research, Darmstadt</p>
             <p>Beamtime coordinator for the Elementary Reactions Physics Program at HADES, simulations for future campaigns, software for data quality, supervision of students.</p></li>
           <li><p class="y">2018 to 2024</p><p class="t">Research associate, Goethe University Frankfurt</p>
             <p>Strangeness production with HADES. Calibration and quality assurance of the data taken in 2019 and 2024. Design and construction of a remote-controlled gas flow system for the drift chambers. Supervision of Bachelor and Master students.</p></li>
           <li><p class="y">Since 2014</p><p class="t">Teaching, Goethe University Frankfurt</p>
             <p>Tutor for undergraduate physics courses and for physics for pharmacy students until 2018. Teaching alongside research afterwards, including the advanced practical course.</p></li>
-        </ul>
+        </ol>
       </div>
       <div>
         <h3>Education</h3>
-        <ul>
+        <ol>
           <li><p class="y">2018 to 2023</p><p class="t">PhD in physics (Dr. phil. nat.), Goethe University Frankfurt</p>
             <p><a href="https://publikationen.ub.uni-frankfurt.de/files/79720/mkohls_PhD-thesis.pdf">Production of K<sup>±</sup> and φ-Mesons in Ag+Ag-Collisions at 1.58 A GeV</a>, with HADES. Supervisor: Prof. Dr. Joachim Stroth. Member of the Helmholtz Graduate School for Hadron and Ion Research.</p></li>
           <li><p class="y">2016 to 2018</p><p class="t">Master of Science in physics, Goethe University Frankfurt</p>
             <p><span lang="de">Bau und Test von Szintillationsfaser-Spurdetektoren für die R<sup>3</sup>B-Kollaboration an der GSI</span> (construction and test of scintillating-fibre trackers). Supervisor: Prof. Dr. René Reifarth.</p></li>
           <li><p class="y">2011 to 2016</p><p class="t">Bachelor of Science in physics, Goethe University Frankfurt</p>
             <p>Feasibility study for measurement of intermediate mass e<sup>+</sup>e<sup>−</sup> pairs from correlated semileptonic decays of heavy-flavor hadrons, with ALICE. Supervisor: Prof. Dr. Harald Appelshäuser.</p></li>
-        </ul>
+        </ol>
       </div>
     </div>
   </section>
 </main>
 
 <footer class="end" id="contact">
+  <h2>Get in touch</h2>
   <a class="mail" href="mailto:m.kohls@gsi.de">m.kohls@gsi.de</a>
   <ul>
     <li><a href="https://inspirehep.net/authors/1891223">INSPIRE</a></li>
@@ -404,10 +347,13 @@
     <li><a href="https://github.com/htbNoob">GitHub</a></li>
     <li><a href="https://apps.aavso.org/v2/users/mkohls/">AAVSO</a></li>
   </ul>
-  <p>This is a personal website. It sets no cookies and loads nothing from third parties. It is hosted on GitHub Pages.</p>
+  <p class="fine">This is a personal website. It sets no cookies and loads nothing from third parties. It is hosted on GitHub Pages.</p>
 </footer>
 
+<script src="assets/page.js" defer></script>
+<script src="assets/collision.js" defer></script>
 <script src="assets/tracks.js" defer></script>
+<script src="assets/transit.js" defer></script>
 <script src="assets/dypeg.js" defer></script>
 </body>
 </html>

@@ -12,16 +12,21 @@ Plain HTML, CSS and JavaScript. No build step, no libraries, nothing loaded from
 
 | File | Content |
 | --- | --- |
-| `index.html` | All text and links. For a new paper or talk, copy a `<li>` block in the matching list |
+| `index.html` | All text and links. For a new paper or talk, copy a `<li>` block in the matching list, then adjust the counts and the small bar chart (`--n` is the number of papers) |
 | `assets/style.css` | Colours, type and layout |
-| `assets/tracks.js` | Opening plot: a small simulation of velocity against momentum |
+| `assets/page.js` | Menu, publication filter, effects on scrolling |
+| `assets/collision.js` | Opening animation: two silver nuclei with random nucleons and impact parameter |
+| `assets/tracks.js` | Simulated velocity against momentum, with the mass under the pointer |
+| `assets/transit.js` | Transits of the eleven observed planets. Add a new observation date to `seen`, or a new planet as a line |
 | `assets/dypeg.js` | Light curve of DY Pegasi with the 85 measured points |
-| `assets/img` | Screenshots, tab icon and link preview |
+| `assets/img` | Portrait, screenshots, tab icon and link preview |
 
 To try it locally, run `python -m http.server` in this folder and open http://localhost:8000.
 
 ## Sources
 
-Publications from [INSPIRE](https://inspirehep.net/authors/1891223), observations from the [AAVSO](https://apps.aavso.org/v2/users/mkohls/) databases, both as of 27 December 2026.
+Publications from [INSPIRE](https://inspirehep.net/authors/1891223), observations from the [AAVSO](https://apps.aavso.org/v2/users/mkohls/) databases, both as of 27 December 2026. Planet values from [ExoClock](https://www.exoclock.space/) (CC BY 4.0), Vanderburg et al. 2020 and Hartman et al. 2024.
+
+Animations stop for visitors who have asked their system for reduced motion.
 
 Typefaces: Archivo and STIX Two Text, both under the SIL Open Font License (see `assets/fonts`).

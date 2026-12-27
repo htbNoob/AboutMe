@@ -1,4 +1,4 @@
-/* Opening plot: velocity against momentum, the way HADES tells particles apart.
+/* Plot in the research section: velocity against momentum, the way HADES tells particles apart.
    A simple model: thermal spectra in Ag+Ag at 1.58 A GeV, boosted to the laboratory,
    polar angles 18 to 85 degrees, 2 % momentum and 1.3 % time-of-flight resolution. */
 (function () {
@@ -111,7 +111,8 @@
   cv.addEventListener('pointermove', move); cv.addEventListener('pointerdown', move);
   var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches, step = Math.ceil(N / 110);
   function run() { add(Math.min(N, shown + step)); draw(); if (shown < N) requestAnimationFrame(run); }
-  layout(); start(); if (still) { add(N); draw(); } else run();
+  layout(); start(); draw();
+  if (still || !window.IntersectionObserver) { add(N); draw(); } else { var io = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { io.disconnect(); run(); } }, { threshold: .35 }); io.observe(cv); }
   if (document.fonts && document.fonts.load) Promise.all([document.fonts.load('600 19px "STIX Two Text"', 'Kπ'), document.fonts.load('500 14px Archivo')]).then(draw);
   var last = W; window.addEventListener('resize', function () { if (cv.clientWidth === last && cv.clientHeight === H) return; last = cv.clientWidth; layout(); start(); draw(); });
 })();
