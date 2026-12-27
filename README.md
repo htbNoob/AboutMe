@@ -23,6 +23,10 @@ Plain HTML, CSS and JavaScript. No build step, no libraries, nothing loaded from
 
 To try it locally, run `python -m http.server` in this folder and open http://localhost:8000.
 
+## Contact
+
+The button at the bottom of the page opens a new issue in this repository. Issues must be switched on under *Settings > General > Features*.
+
 ## Sources
 
 Publications from [INSPIRE](https://inspirehep.net/authors/1891223), observations from the [AAVSO](https://apps.aavso.org/v2/users/mkohls/) databases, both as of 27 December 2026. Planet values from [ExoClock](https://www.exoclock.space/) (CC BY 4.0), Vanderburg et al. 2020 and Hartman et al. 2024.

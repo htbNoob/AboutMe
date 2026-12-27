@@ -187,7 +187,7 @@ h1{font-size:clamp(3.2rem,7vw,6.4rem);font-weight:680;font-stretch:88%;line-heig
 
 .end{background:var(--night);color:#fff;padding:clamp(3rem,6vw,5rem) var(--pad) 2.5rem}
 .end a{color:#fff}
-.end .mail{display:inline-block;margin-top:1rem;font-size:clamp(1.5rem,3.4vw,2.5rem);font-weight:640;font-stretch:90%;line-height:1.2}
+.end .btn{color:var(--ink);margin-top:1.6rem}
 .end ul{display:flex;flex-wrap:wrap;gap:.4rem 1.7rem;font-weight:560;margin-top:1.4rem}
 .end .fine{margin-top:3rem;padding-top:1.4rem;border-top:1px solid #4a4394;color:var(--onnight);font-size:1rem}
 
