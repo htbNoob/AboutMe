@@ -150,6 +150,10 @@ h1{font-size:clamp(3.2rem,7vw,6.4rem);font-weight:680;font-stretch:88%;line-heig
 .shot img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .shot:hover img,.shot:focus-visible img{transform:scale(1.035)}
 .games p{margin-top:.5rem}
+.across{grid-column:1/-1;display:grid;grid-template-columns:subgrid;align-items:center}
+.across .shot{margin-bottom:0}
+.across p{max-width:38rem}
+.across p+p{margin-top:.8rem}
 
 /* sky */
 .sky{background:var(--night);color:#fff}
@@ -220,6 +224,7 @@ h1{font-size:clamp(3.2rem,7vw,6.4rem);font-weight:680;font-stretch:88%;line-heig
   .card0>img{height:20rem;border-radius:4px 4px 0 0;object-position:50% 12%}
   .facts,.duo,.own,.talks,.games,.cv{grid-template-columns:minmax(0,1fr)}
   .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .across{row-gap:1.2rem}
   .plot{padding-left:.8rem}
   .years{gap:.3rem}
   .plot .read{min-height:3em}
