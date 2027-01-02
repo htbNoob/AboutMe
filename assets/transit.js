@@ -1,11 +1,13 @@
-/* The eleven planets under observer code KMAM, in front of their stars.
+/* The fifteen planets under observer code KMAM, in front of their stars.
    k: planet radius / star radius, b: impact parameter, d: transit duration in hours, T: star temperature in K.
    Values: ExoClock (CC BY 4.0); TIC 46432937 b from Hartman et al. 2024; WD 1856+534 b from Vanderburg et al. 2020.
-   seen: observations in the AAVSO Exoplanet Database, 27 December 2026. */
+   seen: observations in the AAVSO Exoplanet Database, 2 January 2027. */
 (function () {
   'use strict';
   var planets = [
     { n: 'CoRoT-2 b', k: .1667, b: .253, d: 2.28, T: 5696, P: 1.743, seen: ['2024-11-05', '2026-08-02', '2026-08-09'] },
+    { n: 'Gaia-2 b', k: .1276, b: .724, d: 2.83, T: 5720, P: 3.692, seen: ['2026-12-31'] },
+    { n: 'K2-29 b', k: .1419, b: .581, d: 2.22, T: 5358, P: 3.259, seen: ['2026-12-24'] },
     { n: 'NGTS-10 b', k: .1765, b: .849, d: 1.10, T: 4600, P: .767, seen: ['2025-02-04'] },
     { n: 'Qatar-1 b', k: .1463, b: .645, d: 1.66, T: 4861, P: 1.420, seen: ['2024-10-19'] },
     { n: 'Qatar-4 b', k: .138, b: .31, d: 2.14, T: 5215, P: 1.805, seen: ['2026-07-23'] },
@@ -13,6 +15,8 @@
     { n: 'TIC 46432937 b', k: .2304, b: .825, d: 1.195, T: 3673, P: 1.440, seen: ['2024-10-24'] },
     { n: 'TOI-3714 b', k: .204, b: .253, d: 1.64, T: 3660, P: 2.155, seen: ['2024-09-28'] },
     { n: 'TrES-3 b', k: .16309, b: .835, d: 1.36, T: 5650, P: 1.306, seen: ['2024-08-21', '2024-09-24', '2026-07-24'] },
+    { n: 'WASP-12 b', k: .1178, b: .349, d: 3.0, T: 6300, P: 1.091, seen: ['2027-01-01'] },
+    { n: 'WASP-35 b', k: .1241, b: .291, d: 3.16, T: 5990, P: 3.162, seen: ['2026-12-31'] },
     { n: 'WASP-43 b', k: .1594, b: .668, d: 1.23, T: 4400, P: .813, seen: ['2025-01-09', '2025-01-27', '2025-02-22'] },
     { n: 'WASP-163 b', k: .119, b: .449, d: 2.26, T: 5500, P: 1.610, seen: ['2026-08-01'] },
     { n: 'WD 1856+534 b', k: 7.28, b: 7.16, d: .133, T: 4710, P: 1.408, seen: ['2024-10-07'], x: 'The star is a white dwarf, so the planet is seven times wider than its star.' }

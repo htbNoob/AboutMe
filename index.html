@@ -15,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=3">
+<link rel="stylesheet" href="assets/style.css?v=4">
 <script>document.documentElement.className = 'js';</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Marvin Kohls","honorificPrefix":"Dr.","jobTitle":"Researcher","url":"https://htbnoob.github.io/AboutMe/","image":"https://htbnoob.github.io/AboutMe/assets/img/portrait.webp","worksFor":{"@type":"Organization","name":"GSI Helmholtzzentrum für Schwerionenforschung"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Goethe University Frankfurt"},"sameAs":["https://inspirehep.net/authors/1891223","https://www.linkedin.com/in/marvin-kohls-0195991b7/","https://github.com/htbNoob","https://apps.aavso.org/v2/users/mkohls/"]}
@@ -70,7 +70,7 @@
       <div><b data-to="23">23</b><span>scientific works, 4 of them as first author</span></div>
       <div><b data-to="3.3" data-dec="1" data-rest=" billion">3.3 billion</b><span>Ag+Ag collisions analysed for my PhD</span></div>
       <div><b data-to="6">6</b><span>contributions to international conferences</span></div>
-      <div><b data-to="18">18</b><span>exoplanet observations in the AAVSO database</span></div>
+      <div><b data-to="22">22</b><span>exoplanet observations in the AAVSO database</span></div>
     </div>
   </section>
 
@@ -282,7 +282,7 @@
   <section class="band sky" id="astronomy">
     <h2>Exoplanets and variable stars</h2>
     <p class="lead">Predicted transit times grow more uncertain every year unless someone keeps measuring them. My goal is detailed follow-up observations of known transiting exoplanets. I am a member of the <a href="https://www.aavso.org/">American Association of Variable Star Observers (AAVSO)</a>, of <a href="https://science.nasa.gov/citizen-science/exoplanet-watch/">NASA's Exoplanet Watch</a> and of the <a href="https://www.physikalischer-verein.de/">Physikalischer Verein</a> in Frankfurt.</p>
-    <p class="lead">My AAVSO observer code is <a href="https://apps.aavso.org/v2/users/mkohls/">KMAM</a>. So far it stands for <a href="https://apps.aavso.org/exosite/?obscode=KMAM&amp;in_notes=&amp;star_name=&amp;exoplanet_name=&amp;start_date=&amp;end_date=&amp;results_per_page=&amp;search=true">18 observations of 11 planets</a>. In 2025 I received the AAVSO Exoplanet 10 award.</p>
+    <p class="lead">My AAVSO observer code is <a href="https://apps.aavso.org/v2/users/mkohls/">KMAM</a>. So far it stands for <a href="https://apps.aavso.org/exosite/?obscode=KMAM&amp;in_notes=&amp;star_name=&amp;exoplanet_name=&amp;start_date=&amp;end_date=&amp;results_per_page=&amp;search=true">22 observations of 15 planets</a>. In 2025 I received the AAVSO Exoplanet 10 award.</p>
     <div class="transit">
       <canvas id="sky" role="img" aria-label="Animation: a planet crosses its star, and the star's brightness drops and recovers."></canvas>
       <div>
@@ -293,26 +293,28 @@
         <p class="note">Computed from catalogue values (<a href="https://www.exoclock.space/">ExoClock</a>, <a href="https://doi.org/10.1038/s41586-020-2713-y">Vanderburg et al. 2020</a>, <a href="https://arxiv.org/abs/2407.07187">Hartman et al. 2024</a>). Star, planet and path are to scale.</p>
       </div>
     </div>
+    <h3 class="gap">My transit of WASP-35 b</h3>
+    <figure class="curve">
+      <div id="wasp35"></div>
+      <figcaption>On 31 December 2026 the planet WASP-35 b passed in front of its star and hid about 1.9 % of its light. I recorded the 96 measurements with a robotic <a href="https://mo-www.cfa.harvard.edu/MicroObservatory/">MicroObservatory</a> telescope; they are in the <a href="https://apps.aavso.org/exosite/g/23792/">AAVSO database</a>. Shape and timing of the white line follow from the known size and orbit of the planet and are not fitted to my points.</figcaption>
+    </figure>
     <h3 class="gap">My light curve of DY Pegasi</h3>
     <figure class="curve">
       <div id="dypeg"></div>
-      <figcaption>This star swells and shrinks every 105 minutes. I measured these 85 points on 25 October 2026 using my Seestar S50; they are in the <a href="https://apps.aavso.org/v2/data/search/photometry/?observer=KMAM">AAVSO database</a>.</figcaption>
+      <figcaption>This star swells and shrinks every 105 minutes. I followed it on two evenings in October 2026 with my Seestar S50. Laid on top of each other, the 249 points cover one full cycle. The first evening is shifted by 0.04 magnitudes to match the second; its original data are in the <a href="https://apps.aavso.org/v2/data/search/photometry/?observer=KMAM">AAVSO database</a>.</figcaption>
     </figure>
     <h3 class="gap">Tools for observers</h3>
     <div class="obs">
       <div>
-        <a class="shot" href="https://htbnoob.github.io/SeestarExoplanetCalculator/"><img src="assets/img/seestar-calculator.webp" width="1360" height="640" loading="lazy" alt="The calculator's picture of one night: height of each candidate from sunset to sunrise"></a>
+        <a class="shot" href="https://htbnoob.github.io/SeestarExoplanetCalculator/"><img src="assets/img/seestar-calculator.webp?v=2" width="1360" height="640" loading="lazy" alt="The calculator's picture of one night: height of each candidate from sunset to sunrise"></a>
         <h4><a href="https://htbnoob.github.io/SeestarExoplanetCalculator/">Seestar Exoplanet Calculator</a></h4>
-        <p>Which planet transits and star eclipses can your telescope catch tonight, and how clearly will you see them? It runs in the browser, is built around the ZWO Seestar S50 and has presets for larger telescopes.</p>
+        <p>Which planet transits and star eclipses can your telescope catch tonight, and how clearly will you see them? It runs in the browser, is built around the ZWO Seestar S50 and has presets for larger telescopes. After the night it evaluates your measurement, too.</p>
       </div>
       <ul class="side">
         <li>
-          <h4><a href="https://github.com/htbNoob/SeestarExoplanetCalculatorAndroidApp">Seestar Exoplanet Planner</a></h4>
-          <p>The same planning tools as an Android app.</p>
-        </li>
-        <li>
-          <h4><a href="https://github.com/htbNoob/VarFit">VarFit</a></h4>
-          <p>An Android app that fits variable-star and transit models to Seestar photometry and writes files ready for the AAVSO.</p>
+          <h4><a href="https://github.com/htbNoob/SeestarExoplanetCalculatorAndroidApp">Seestar Planner for Android</a></h4>
+          <p>The calculator as an app that also works without a network, for dark places far from any signal.</p>
+          <p>Share a table from the Seestar app with it and it fits the light curve, gives the time of the maximum, eclipse or transit with its error, and writes files for the AAVSO.</p>
         </li>
       </ul>
     </div>
@@ -363,7 +365,8 @@
 <script src="assets/page.js?v=2" defer></script>
 <script src="assets/collision.js?v=2" defer></script>
 <script src="assets/tracks.js?v=2" defer></script>
-<script src="assets/transit.js?v=2" defer></script>
-<script src="assets/dypeg.js?v=2" defer></script>
+<script src="assets/transit.js?v=3" defer></script>
+<script src="assets/wasp35.js?v=1" defer></script>
+<script src="assets/dypeg.js?v=3" defer></script>
 </body>
 </html>

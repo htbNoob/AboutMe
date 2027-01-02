@@ -170,6 +170,9 @@ h1{font-size:clamp(3.2rem,7vw,6.4rem);font-weight:680;font-stretch:88%;line-heig
 .curve svg{display:block;width:100%;height:auto;overflow:visible}
 .curve text{font:500 14px var(--sans);fill:var(--onnight)}
 .curve{margin-top:1.4rem}
+.curve .marks{display:flex;flex-wrap:wrap;gap:.3rem 1.5rem;margin-top:.8rem;font-size:.95rem;color:var(--onnight)}
+.curve .marks span{display:inline-flex;align-items:center;gap:.5rem}
+.curve .marks svg{width:auto;flex:none}
 .curve figcaption{margin-top:.8rem;color:var(--onnight);max-width:44rem}
 .js .curve .pt{opacity:0}
 .js .curve.in .pt{opacity:1;transition:opacity .25s;transition-delay:calc(var(--i)*22ms)}
